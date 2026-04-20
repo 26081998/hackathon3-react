@@ -47,7 +47,7 @@ export function MessagesTable({
   };
 
   return (
-    <div className="relative overflow-x-auto rounded-[28px] border border-slate-200 bg-white shadow-md">
+    <div className="relative overflow-x-auto rounded-[28px]  border-slate-200 bg-white shadow-md">
       <table className="w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-slate-200 bg-slate-50">
@@ -133,11 +133,11 @@ export function MessagesTable({
                   </span>
                 </td>
                 <td className="px-4 py-3">
-                  <span className={`inline-block rounded-full px-3 py-1 text-xs font-medium border ${actionTone(message.action)}`}>
+                  <span className={`inline-block rounded-full px-3 py-1 text-xs font-medium border whitespace-nowrap ${actionTone(message.action)}`}>
                     {message.action.replace("-", " ")}
                   </span>
                 </td>
-                <td className="px-4 py-3 text-slate-700">{message.assigned_team}</td>
+                <td className="px-4 py-3 text-slate-700 whitespace-nowrap">{message.assigned_team}</td>
                 <td className="px-4 py-3 text-slate-700 whitespace-nowrap">{formatDate(message.created_at)}</td>
               </tr>
             ))

@@ -64,6 +64,7 @@ export function MessageFilterPanel({ onApplyFilters, onReset, teams }: MessageFi
           value={filters.intent || ""}
           onChange={(e) => setFilters({ ...filters, intent: (e.target.value as IntentType) || null })}
           className="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-slate-900 focus:border-slate-500 focus:outline-none focus:ring-2 focus:ring-slate-200"
+          
         >
           <option value="">All Intents</option>
           {intents.map((intent) => (

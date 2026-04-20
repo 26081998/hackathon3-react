@@ -31,7 +31,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <nav className="border-b border-slate-200 bg-white shadow-sm">
-          <div className="mx-auto max-w-7xl px-6 py-3 sm:px-8">
+          <div className="mx-auto px-6 py-3 sm:px-8">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-8">
                 <a href="/" className="text-lg font-bold text-slate-900 hover:text-slate-700">
